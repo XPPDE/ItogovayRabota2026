@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.11" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\ProductImages\IMG_KB_164811.png" />
+    <Resource Include="Resources\ProductImages\IMG_KB_164816.png" />
+    <Resource Include="Resources\ProductImages\IMG_KB_185501.png" />
+    <Resource Include="Resources\ProductImages\IMG_KSd_185508.png" />
+    <Resource Include="Resources\ProductImages\IMG_KSd_195207.png" />
+    <Resource Include="Resources\ProductImages\IMG_KSho_185512.png" />
+    <Resource Include="Resources\ProductImages\IMG_KS_195213.png" />
+    <Resource Include="Resources\ProductImages\IMG_KS_195217.png" />
+    <Resource Include="Resources\ProductImages\IMG_KS_195222.png" />
+    <Resource Include="Resources\ProductImages\IMG_MB_174349.png" />
+    <Resource Include="Resources\ProductImages\IMG_MB_191200.png" />
+    <Resource Include="Resources\ProductImages\IMG_MB_191205.png" />
+    <Resource Include="Resources\ProductImages\IMG_MSho_190514.png" />
+    <Resource Include="Resources\ProductImages\IMG_MSho_190518.png" />
+    <Resource Include="Resources\ProductImages\IMG_MSho_191612.png" />
+    <Resource Include="Resources\ProductImages\IMG_MS_185531.png" />
+    <Resource Include="Resources\ProductImages\IMG_MS_185532.png" />
+    <Resource Include="Resources\ProductImages\IMG_MS_185533.png" />
+    <Resource Include="Resources\ProductImages\IMG_WB_170859.png" />
+    <Resource Include="Resources\ProductImages\IMG_WB_170905.png" />
+    <Resource Include="Resources\ProductImages\IMG_WB_170906.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSd_174332.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSd_185156.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSd_185551.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSho_174409.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSho_185202.png" />
+    <Resource Include="Resources\ProductImages\IMG_WSho_185545.png" />
+    <Resource Include="Resources\ProductImages\IMG_WS_174110.png" />
+    <Resource Include="Resources\ProductImages\IMG_WS_185528.png" />
+    <Resource Include="Resources\ProductImages\IMG_WS_185535.png" />
+    <Resource Include="Resources\ProductImages\IMG_WS_185538.png" />
+  </ItemGroup>
+</Project>
