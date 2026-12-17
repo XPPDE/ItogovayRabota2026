@@ -34,7 +34,7 @@ public sealed class ChudoObuvDbContext : DbContext
             new User { UserId = 1, LastName = "Иванов", FirstName = "Иван", MiddleName = "Иванович", Login = "admin", RoleId = 1, IsActive = true },
             new User { UserId = 2, LastName = "Петрова", FirstName = "Анна", MiddleName = "Сергеевна", Login = "manager", RoleId = 2, IsActive = true },
             new User { UserId = 3, LastName = "Сидоров", FirstName = "Павел", MiddleName = "Андреевич", Login = "client", RoleId = 3, IsActive = true });
-        // Демонстрационные справочники и каталог. Импорт исходных данных заказчика выполняется отдельно при наличии файлов Приложения 2.
+        
         b.Entity<Category>().HasData(new Category { CategoryId = 1, CategoryName = "Обувь" });
         b.Entity<Subcategory>().HasData(new Subcategory { SubcategoryId = 1, CategoryId = 1, SubcategoryName = "Кроссовки" }, new Subcategory { SubcategoryId = 2, CategoryId = 1, SubcategoryName = "Туфли" });
         b.Entity<Manufacturer>().HasData(new Manufacturer { ManufacturerId = 1, ManufacturerName = "Демо производство" });
