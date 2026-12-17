@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\uiassets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\uiassets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|c:\\users\\lime\\downloads\\chudoobuv_wpf_mssql_net8_efcore_completed\\chudoobuv\\chudoobuv\\data\\chudoobuvdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A80D3D7-8E1B-4A68-8D43-1A9E23A2F101}|ChudoObuv\\ChudoObuv.csproj|solutionrelative:chudoobuv\\data\\chudoobuvdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d455e273-1acb-491f-b5c9-760a99044cf9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UiAssets.cs",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\UiAssets.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\UiAssets.cs",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\UiAssets.cs",
+              "RelativeToolTip": "ChudoObuv\\UiAssets.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwC8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:22:20.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\Data\\Db.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\Data\\Db.cs",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\Data\\Db.cs",
+              "RelativeToolTip": "ChudoObuv\\Data\\Db.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:11:15.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:12:30.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\MainWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T19:12:13.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:11:34.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChudoObuvDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\Data\\ChudoObuvDbContext.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\Data\\ChudoObuvDbContext.cs",
+              "ToolTip": "C:\\Users\\Lime\\Downloads\\ChudoObuv_WPF_MSSQL_NET8_EFCore_completed\\ChudoObuv\\ChudoObuv\\Data\\ChudoObuvDbContext.cs",
+              "RelativeToolTip": "ChudoObuv\\Data\\ChudoObuvDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:04:52.299Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
